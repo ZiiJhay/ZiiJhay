@@ -1,41 +1,110 @@
-# Carl Justine Dagohoy
+<p align="center">
+  <img src="banner.png" alt="ZIIJHAYVFX — Android Developer • Computer Engineering" width="100%">
+</p>
 
-**Computer Engineering student & builder from the Philippines** — I design and build practical software that solves everyday problems.
+<p align="center"><b>ZIIJHAYVFX</b> — small tools, built to feel fast on any phone.</p>
 
-## About
-
-I'm a Computer Engineering student at Bestlink College of the Philippines. I build lightweight Android apps for low-storage phones, web systems, and point-of-sale software — small tools, made carefully, that work on real devices and real connections. I also work in customer service, which keeps everything I build grounded in what actual users need.
-
-## My Android Apps
-
-All of my apps are free, tiny, and distributed through the **[ziijhay-apps](https://github.com/ZiiJhay/ziijhay-apps)** repository. Install the Hub once, and it handles downloads and updates for everything else.
-
-| App | What it does |
-| --- | --- |
-| <img src="images/ziijhayhub.png" alt="ZiiJhay Hub icon" width="40"> **[ZiiJhay Hub](https://github.com/ZiiJhay/ziijhay-apps)** | The front door: every ZiiJhay app in one place, with descriptions, step-by-step guides, and update checks. |
-| <img src="images/ziijhayhatch.png" alt="ZiiJhayHatch icon" width="40"> **[ZiiJhayHatch](https://github.com/ZiiJhay/ziijhay-apps)** | Opens huge ZIP files on nearly full phones — the archive shrinks as it extracts, so a 60 GB ZIP no longer needs 120 GB free. |
-| <img src="images/ziijhaypack.png" alt="ZiiJhayPack icon" width="40"> **[ZiiJhayPack](https://github.com/ZiiJhay/ziijhay-apps)** | Packs a game's data and obb folders into one verified, shareable file — no re-downloading the game. |
-| **K-Task ZJ** | An app hibernator that puts background apps to sleep to save battery and memory. *Just released — get it in the Hub.* |
-
-**[Get my apps →](https://github.com/ZiiJhay/ziijhay-apps/releases)** — every release is on the ziijhay-apps releases page, or just open the Hub and install from there.
-
-## Web Projects
-
-- **[Portfolio](https://portfolio-cjd.netlify.app/)** — my personal portfolio site
-- <img src="images/golden-orchard.png" alt="Golden Orchard logo" width="20"> **[Golden Orchard](https://goldenorchard.freedev.app/)** — a full demo gift shop with cart, checkout, and order tracking (PHP / MySQL)
-- **Bestlink Lost & Found Portal** — my capstone project: an intra-campus lost and found system for Bestlink College of the Philippines
-- **[Tito Jay's Silog POS](https://titojaysilog.ct.ws/)** — a web-based point-of-sale system for a Filipino eatery
-
-## Tech I Use
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## Contact
-
-- **Portfolio:** [portfolio-cjd.netlify.app](https://portfolio-cjd.netlify.app/)
-- **LinkedIn:** [carl-justine-dagohoy](https://ph.linkedin.com/in/carl-justine-dagohoy-465127400)
-- **Facebook:** [carl.justine.dagohoy.2025](https://www.facebook.com/carl.justine.dagohoy.2025)
+<p align="center">
+  <a href="https://github.com/ziijhayvfx?tab=followers"><img src="https://img.shields.io/github/followers/ziijhayvfx?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=ziijhayvfx&label=PROFILE%20VIEWS&style=for-the-badge&color=22D3EE" alt="Profile views">
+  <a href="https://portfolio-cjd.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-portfolio--cjd.netlify.app-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
 
 ---
 
-*Project source code is kept in private repositories; the public [ziijhay-apps](https://github.com/ZiiJhay/ziijhay-apps) repository is where my apps are released.*
+## `> whoami`
+
+I build software that respects the phone it runs on. Most of my work lives on ordinary Android devices — budget phones with small storage and big game libraries — so everything I ship stays light, says honestly what it can and cannot do, and feels smooth where it counts. Off Android, I build web systems end to end: portals, shops, and point-of-sale software that real people rely on every day.
+
+```java
+public class Carl {
+    String name = "Carl Justine Dagohoy";
+    String role = "Computer Engineering Student & Android Developer";
+    String[] playground = {"Android Tools", "Web Systems", "POS Software"};
+    String[] weapons = {"Java", "PHP", "JavaScript", "MySQL"};
+
+    String vibe() {
+        return "Lightweight tools that stay smooth on any phone.";
+    }
+
+    String status() {
+        return "Open to OJT & new opportunities";
+    }
+}
+```
+
+---
+
+## `> ls ~/arsenal`
+
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,php,js,html,css,mysql" alt="Java, PHP, JavaScript, HTML, CSS, MySQL">
+</p>
+
+<p align="center"><b>Platform &amp; Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,linux,netlify" alt="Android Studio, Git, GitHub, VS Code, Linux, Netlify">
+</p>
+
+---
+
+## `> cat featured_projects.md`
+
+**My Android apps** — free, lightweight, and made for the whole world, not just flagship phones. Get them all through the Hub:
+
+- **[ZiiJhay Hub](https://github.com/ziijhayvfx/ziijhay-apps)** — One small doorway to every app below: browse, download, verify, and update them in one place.
+- **[ZiiJhayHatch](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/hatch-v0.3)** — Extracts huge ZIP archives on low-storage phones, freeing space as it goes instead of needing double.
+- **[ZiiJhayPack](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/pack-v0.3)** — Packs a game's data and OBB folders into one verified archive, so game data can be shared instead of re-downloaded.
+- **[K-Task ZJ](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/ktaskzj-v0.4)** — A Greenify-style app hibernator with Root, Shizuku, and no-root modes, with real memory numbers.
+- **Gx Galaxy** by **ZGDNEXT** *(in development)* — My own game space: a floating in-game toolbox, a true FPS meter, and a profile for every game.
+
+**Web systems:**
+
+- **[Bestlink Lost & Found Portal](https://bcp-lostfound.ct.ws)** — My capstone: an intra-campus lost-and-found system with student claim tickets, QR verification, and an OSAS admin panel.
+- **[Golden Orchard](https://goldenorchard.freedev.app/)** — A gift shop with live search, gift finder, and a hidden 200-song music player.
+- **[Tito Jay's Silog POS](https://titojaysilog.ct.ws/)** — The point-of-sale system I led for a real silog eatery, running live every day.
+- **[My Portfolio](https://portfolio-cjd.netlify.app/)** — The whole story, with live demos of everything above.
+
+### Meet the mascot
+
+She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one character, two forms: full-size for the lobby and artwork, mini for riding along on screen while you play.
+
+<table>
+  <tr>
+    <td align="center"><img src="character.png" alt="Gx Galaxy mascot, full form" height="280"></td>
+    <td align="center"><img src="mini.png" alt="Gx Galaxy mascot, mini form" height="280"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Full form</b> — the star of the show</td>
+    <td align="center"><b>Mini form</b> — your on-screen companion</td>
+  </tr>
+</table>
+
+---
+
+## `> top --user ziijhayvfx`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ziijhayvfx&show_icons=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ziijhayvfx's GitHub stats" height="170">
+  <img src="https://streak-stats.demolab.com?user=ziijhayvfx&background=0D1117&border=30363D&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="ziijhayvfx's contribution streak" height="170">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ziijhayvfx/ziijhayvfx/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions">
+</p>
+
+---
+
+## `> ping carl`
+
+<p align="center">
+  <a href="https://portfolio-cjd.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://ph.linkedin.com/in/carl-justine-dagohoy-465127400"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/carl.justine.dagohoy.2025"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://github.com/ziijhayvfx"><img src="https://img.shields.io/badge/GitHub-ziijhayvfx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <img src="footer.png" alt="" width="100%">
+</p>
