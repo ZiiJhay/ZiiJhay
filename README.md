@@ -15,7 +15,7 @@ All of my apps are free, tiny, and distributed through the **[ziijhay-apps](http
 | <img src="images/ziijhayhub.png" alt="ZiiJhay Hub icon" width="40"> **[ZiiJhay Hub](https://github.com/ZiiJhay/ziijhay-apps)** | The front door: every ZiiJhay app in one place, with descriptions, step-by-step guides, and update checks. |
 | <img src="images/ziijhayhatch.png" alt="ZiiJhayHatch icon" width="40"> **[ZiiJhayHatch](https://github.com/ZiiJhay/ziijhay-apps)** | Opens huge ZIP files on nearly full phones — the archive shrinks as it extracts, so a 60 GB ZIP no longer needs 120 GB free. |
 | <img src="images/ziijhaypack.png" alt="ZiiJhayPack icon" width="40"> **[ZiiJhayPack](https://github.com/ZiiJhay/ziijhay-apps)** | Packs a game's data and obb folders into one verified, shareable file — no re-downloading the game. |
-| **K-Task ZJ** | An app hibernator that puts background apps to sleep to save battery and memory. *Currently in testing — not yet released.* |
+| **K-Task ZJ** | An app hibernator that puts background apps to sleep to save battery and memory. *Just released — get it in the Hub.* |
 
 **[Get my apps →](https://github.com/ZiiJhay/ziijhay-apps/releases)** — every release is on the ziijhay-apps releases page, or just open the Hub and install from there.
 
