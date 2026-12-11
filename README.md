@@ -5,6 +5,10 @@
 <p align="center"><b>ZIIJHAYVFX</b> — small tools, built to feel fast on any phone.</p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;background=00000000&amp;lines=Web+Developer;Computer+Engineering+Student;Always+learning+new+tools;Open+to+OJT+%26+new+opportunities" alt="Web Developer — Computer Engineering Student — Always learning new tools — Open to OJT and new opportunities">
+</p>
+
+<p align="center">
   <a href="https://github.com/ziijhayvfx?tab=followers"><img src="https://img.shields.io/github/followers/ziijhayvfx?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="GitHub followers"></a>
   <img src="https://komarev.com/ghpvc/?username=ziijhayvfx&label=PROFILE%20VIEWS&style=for-the-badge&color=22D3EE" alt="Profile views">
   <a href="https://portfolio-cjd.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-portfolio--cjd.netlify.app-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
