@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="ZIIJHAYVFX — Android Developer • Computer Engineering" width="100%">
+  <img src="banner.png" alt="ZIIJHAYVFX — Web Developer • Computer Engineering" width="100%">
 </p>
 
 <p align="center"><b>ZIIJHAYVFX</b> — small tools, built to feel fast on any phone.</p>
@@ -19,7 +19,7 @@ I build software that respects the phone it runs on. Most of my work lives on or
 ```java
 public class Carl {
     String name = "Carl Justine Dagohoy";
-    String role = "Computer Engineering Student & Android Developer";
+    String role = "Computer Engineering Student & Web Developer";
     String[] playground = {"Android Tools", "Web Systems", "POS Software"};
     String[] weapons = {"Java", "PHP", "JavaScript", "MySQL"};
 
