@@ -98,11 +98,6 @@ She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one ch
   <img src="https://streak-stats.demolab.com?user=ceejvfx&background=0D1117&border=30363D&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="ceejvfx's contribution streak" height="170">
 </p>
 
-<!-- TODO(CJVFX rebrand): WakaTime username rename is separate and unverified — card still points to ziijhayvfx. After renaming on wakatime.com, change username=ziijhayvfx to username=ceejvfx here. -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=ziijhayvfx&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ceejvfx's WakaTime coding stats" height="170">
-</p>
-
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ceejvfx&theme=tokyonight&no-bg=true&no-frame=true&margin-w=6&column=7" alt="ceejvfx's GitHub trophies"></a>
 </p>
