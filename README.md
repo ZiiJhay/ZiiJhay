@@ -99,6 +99,10 @@ She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one ch
 </p>
 
 <p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ziijhayvfx&theme=tokyonight&no-bg=true&no-frame=true&margin-w=6&column=7" alt="ziijhayvfx's GitHub trophies"></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/ziijhayvfx/ziijhayvfx/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions">
 </p>
 
