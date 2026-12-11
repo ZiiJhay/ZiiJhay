@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="banner.png" alt="ZIIJHAYVFX — Web Developer • Computer Engineering" width="100%">
+  <img src="banner.png" alt="CJVFX — Web Developer • Computer Engineering" width="100%">
 </p>
 
-<p align="center"><b>ZIIJHAYVFX</b> — small tools, built to feel fast on any phone.</p>
+<p align="center"><b>CJVFX</b> — small tools, built to feel fast on any phone.</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;background=00000000&amp;lines=Web+Developer;Computer+Engineering+Student;Always+learning+new+tools;Open+to+OJT+%26+new+opportunities" alt="Web Developer — Computer Engineering Student — Always learning new tools — Open to OJT and new opportunities">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;background=00000000&amp;lines=CJVFX;Web+Developer;Computer+Engineering+Student;Always+learning+new+tools;Open+to+OJT+%26+new+opportunities" alt="CJVFX — Web Developer — Computer Engineering Student — Always learning new tools — Open to OJT and new opportunities">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ziijhayvfx?tab=followers"><img src="https://img.shields.io/github/followers/ziijhayvfx?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="GitHub followers"></a>
-  <img src="https://komarev.com/ghpvc/?username=ziijhayvfx&label=PROFILE%20VIEWS&style=for-the-badge&color=22D3EE" alt="Profile views">
+  <a href="https://github.com/ceejvfx?tab=followers"><img src="https://img.shields.io/github/followers/ceejvfx?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=ceejvfx&label=PROFILE%20VIEWS&style=for-the-badge&color=22D3EE" alt="Profile views">
   <a href="https://portfolio-cjd.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-portfolio--cjd.netlify.app-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
@@ -57,16 +57,20 @@ public class Carl {
 
 **My Android apps** — free, lightweight, and made for the whole world, not just flagship phones. Get them all through the Hub:
 
-- **[ZiiJhay Hub](https://github.com/ziijhayvfx/ziijhay-apps)** — One small doorway to every app below: browse, download, verify, and update them in one place.
-- **[ZiiJhayHatch](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/hatch-v0.3)** — Extracts huge ZIP archives on low-storage phones, freeing space as it goes instead of needing double.
-- **[ZiiJhayPack](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/pack-v0.3)** — Packs a game's data and OBB folders into one verified archive, so game data can be shared instead of re-downloaded.
-- **[K-Task ZJ](https://github.com/ziijhayvfx/ziijhay-apps/releases/tag/ktaskzj-v0.4)** — A Greenify-style app hibernator with Root, Shizuku, and no-root modes, with real memory numbers.
-- **Gx Galaxy** by **ZGDNEXT** *(in development)* — My own game space: a floating in-game toolbox, a true FPS meter, and a profile for every game.
+- **[CJ Hub](https://github.com/ceejvfx/cjhub)** — One small doorway to every app below: browse, download, verify, and update them in one place. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk) · v0.12)
+- **[Wake by CJVFX](https://github.com/ceejvfx/wake)** — Wake up at your stop: GPS alarm, road route with turn-by-turn, offline maps, and missed-stop rescue. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk) · v0.9)
+- **[Dupe by CJVFX](https://github.com/ceejvfx/dupe)** — Finds exact copies of the same file and removes the extras safely, plus a Clean names tab. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk) · v0.10)
+- **[Hatch by CJVFX](https://github.com/ceejvfx/hatch)** — Extracts huge ZIP archives on low-storage phones, freeing space as it goes instead of needing double. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk) · v0.6)
+- **[Pack by CJVFX](https://github.com/ceejvfx/pack)** — Packs a game's data and OBB folders into one verified archive, so game data can be shared instead of re-downloaded. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk) · v0.6)
+- **[K-Task ZJ](https://github.com/ceejvfx/ktaskzj)** — A Greenify-style app hibernator with Root, Shizuku, and no-root modes, with real memory numbers. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk) · v0.7)
+- **[Gx Galaxy](https://github.com/ceejvfx/gxgalaxy)** by **ZGDNEXT** *(in development)* — My own game space: a floating in-game toolbox, a true FPS meter, and a profile for every game. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk) · v0.13)
+
+All downloads also live in the storefront repo: **[ceejvfx-apps](https://github.com/ceejvfx/ceejvfx-apps)**.
 
 **Web systems:**
 
 - **[Bestlink Lost & Found Portal](https://bcp-lostfound.ct.ws)** — My capstone: an intra-campus lost-and-found system with student claim tickets, QR verification, and an OSAS admin panel.
-- **[Golden Orchard](https://goldenorchard.freedev.app/)** — A gift shop with live search, gift finder, and a hidden 200-song music player.
+- **[Golden Orchard](https://goldenorchard.freedev.app/)** — A gift shop with live search, gift finder, and a hidden 681-track music player.
 - **[Tito Jay's Silog POS](https://titojaysilog.ct.ws/)** — The point-of-sale system I led for a real silog eatery, running live every day.
 - **[My Portfolio](https://portfolio-cjd.netlify.app/)** — The whole story, with live demos of everything above.
 
@@ -87,23 +91,24 @@ She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one ch
 
 ---
 
-## `> top --user ziijhayvfx`
+## `> top --user ceejvfx`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ziijhayvfx&show_icons=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ziijhayvfx's GitHub stats" height="170">
-  <img src="https://streak-stats.demolab.com?user=ziijhayvfx&background=0D1117&border=30363D&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="ziijhayvfx's contribution streak" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=ceejvfx&show_icons=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ceejvfx's GitHub stats" height="170">
+  <img src="https://streak-stats.demolab.com?user=ceejvfx&background=0D1117&border=30363D&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6&sideLabels=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="ceejvfx's contribution streak" height="170">
+</p>
+
+<!-- TODO(CJVFX rebrand): WakaTime username rename is separate and unverified — card still points to ziijhayvfx. After renaming on wakatime.com, change username=ziijhayvfx to username=ceejvfx here. -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=ziijhayvfx&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ceejvfx's WakaTime coding stats" height="170">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=ziijhayvfx&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ziijhayvfx's WakaTime coding stats" height="170">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ceejvfx&theme=tokyonight&no-bg=true&no-frame=true&margin-w=6&column=7" alt="ceejvfx's GitHub trophies"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ziijhayvfx&theme=tokyonight&no-bg=true&no-frame=true&margin-w=6&column=7" alt="ziijhayvfx's GitHub trophies"></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ziijhayvfx/ziijhayvfx/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions">
+  <img src="https://raw.githubusercontent.com/ceejvfx/ceejvfx/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions">
 </p>
 
 ---
@@ -114,7 +119,7 @@ She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one ch
   <a href="https://portfolio-cjd.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://ph.linkedin.com/in/carl-justine-dagohoy-465127400"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/carl.justine.dagohoy.2025"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://github.com/ziijhayvfx"><img src="https://img.shields.io/badge/GitHub-ziijhayvfx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/ceejvfx"><img src="https://img.shields.io/badge/GitHub-ceejvfx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="center">
