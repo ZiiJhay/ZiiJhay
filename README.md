@@ -95,6 +95,10 @@ She is the face of **Gx Galaxy**, the first release under **ZGDNEXT** — one ch
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=ziijhayvfx&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="ziijhayvfx's WakaTime coding stats" height="170">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/ziijhayvfx/ziijhayvfx/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions">
 </p>
 
